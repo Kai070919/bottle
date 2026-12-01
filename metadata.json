@@ -1,0 +1,7 @@
+{
+  "name": "星海漂流瓶 | Ocean Whispers",
+  "description": "治癒系匿名漂流瓶互動網站，支援扔瓶傾訴、撈瓶相遇、洋流軌跡追蹤、紙條回信與沉浸式潮汐白噪音。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
